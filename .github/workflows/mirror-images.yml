@@ -2,7 +2,7 @@ name: mirror images
 
 on:
   push:
-    branches: [mirrorsapac]
+    branches: [main]
     paths: ["images/**", ".github/workflows/mirror-images.yml"]
     tags: ["mirror-rsyncd-v*", "mirror-sync-v*"]
   pull_request:
